@@ -32,11 +32,11 @@
         About Me
       </h2>
       
-      <p align="left">
+  <p align="left">
         <b>I am a Computer Science student with a strong interest in Artificial Intelligence, Machine Learning, and Generative AI.</b>
-      </p>
+  </p>
       
-      <ul style="list-style-type: none; padding-left: 0;">
+  <ul style="list-style-type: none; padding-left: 0;">
         <li>🎓 <b>Computer Science Student</b> passionate about AI/ML</li>
         <br/>
         <li>🤖 <b>Hands-on experience</b> building ML and LLM-based projects</li>
